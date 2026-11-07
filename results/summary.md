@@ -1,8 +1,8 @@
 # Automated Experiment & Evaluation Summary
 
-Last updated: `2026-11-07T19:51:54Z`  
+Last updated: `2026-11-07T19:52:07Z`  
 Runner status: `running`  
-Current task: `eval_proxy on rainbow_t2k_ft_4500k_4200k.pth (GPU None)`
+Current task: `idle`
 
 ## Official 100-Episode Evaluations
 
