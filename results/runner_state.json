@@ -8,7 +8,8 @@
     "job_07_finetune_3500k_safe",
     "job_08_search_noisy_swa",
     "job_09_search_noisy_swa_v2",
-    "job_10_official_best_search"
+    "job_10_official_best_search",
+    "job_11_search_noisy_swa_v3"
   ],
   "current_task": "idle",
   "last_heartbeat": "2026-11-07T21:58:13Z",
