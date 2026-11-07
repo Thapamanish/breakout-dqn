@@ -262,6 +262,9 @@ def capture_snapshot():
 def git_sync(commit_message):
     """Stage results/, commit if changed, pull --rebase, and push to origin."""
     try:
+        run_cmd(["git", "config", "user.name", "auto-runner"], timeout=10)
+        run_cmd(["git", "config", "user.email", "mthapa2955@sdsu.edu"], timeout=10)
+        run_cmd(["git", "rebase", "--abort"], timeout=10)
         run_cmd(["git", "add", "results/"], timeout=20)
         status = run_cmd(["git", "status", "--porcelain", "results/"], timeout=20)
         if status.stdout.strip():
@@ -278,7 +281,15 @@ def git_sync(commit_message):
             )
             if commit_res.returncode != 0:
                 log(f"git commit warning: {commit_res.stdout}")
-        pull_res = run_cmd(["git", "pull", "--rebase", "--autostash", "origin", "main"], timeout=60)
+        pull_res = run_cmd(
+            [
+                "git",
+                "-c", "user.name=auto-runner",
+                "-c", "user.email=mthapa2955@sdsu.edu",
+                "pull", "--rebase", "--autostash", "origin", "main",
+            ],
+            timeout=60,
+        )
         if pull_res.returncode != 0:
             log(f"git pull warning: {pull_res.stdout}")
         push_res = run_cmd(["git", "push", "origin", "main"], timeout=60)
