@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T19:11:03Z
+Snapshot time: 2026-11-07T19:19:22Z
 
 === nvidia-smi ===
-Sat Nov  7 19:11:03 2026       
+Sat Nov  7 19:19:22 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,15 +10,15 @@ Sat Nov  7 19:11:03 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
-| N/A   64C    P0            123W /  300W |                  N/A   |     N/A      Default |
+| N/A   62C    P0            117W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
-| N/A   57C    P0            107W /  300W |                  N/A   |     N/A      Default |
+| N/A   55C    P0            105W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   2  NVIDIA A100 80GB PCIe          On  |   00000000:E3:00.0 Off |                   On |
-| N/A   58C    P0            110W /  300W |                  N/A   |     N/A      Default |
+| N/A   53C    P0            106W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -51,11 +51,11 @@ Sat Nov  7 19:11:03 2026
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
-jovyan        82      50  0 18:30 ?        00:00:03 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
+jovyan        82      50  0 18:30 ?        00:00:04 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan       186     167  0 18:37 pts/0    00:00:03 python3 auto_runner.py
-jovyan       466     186 90 18:49 pts/0    00:19:13 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
-jovyan       554     466  9 18:49 pts/0    00:02:05 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
-jovyan       555     466  9 18:49 pts/0    00:02:01 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
+jovyan       466     186 90 18:49 pts/0    00:26:51 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
+jovyan       554     466  9 18:49 pts/0    00:02:47 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
+jovyan       555     466  9 18:49 pts/0    00:02:42 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -103,7 +103,8 @@ jovyan       555     466  9 18:49 pts/0    00:02:01 python3 rainbow_train.py --w
 -rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t1k_ft_5m.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 18:56 rainbow_t2k_ft_4500k_3600k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 19:03 rainbow_t2k_ft_4500k_3700k.pth
--rw-r--r-- 1 jovyan users 129M Nov  7 19:03 rainbow_t2k_ft_4500k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 19:12 rainbow_t2k_ft_4500k_3800k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 19:12 rainbow_t2k_ft_4500k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m_3600k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 00:26 rainbow_target2k_1500k_1000k.pth
