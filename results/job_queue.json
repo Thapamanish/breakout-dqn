@@ -28,15 +28,24 @@
       "cmd": [
         "python3",
         "rainbow_train.py",
-        "--workers", "2",
-        "--max_steps", "4500000",
-        "--n_step", "1",
-        "--target_update_frequency", "2000",
-        "--learning_rate", "1.5e-5",
-        "--replay_capacity", "100000",
-        "--checkpoint_interval", "100000",
-        "--resume", "rainbow_target2k_5m_3500k.pth",
-        "--output", "rainbow_t2k_ft_4500k.pth"
+        "--workers",
+        "2",
+        "--max_steps",
+        "4500000",
+        "--n_step",
+        "1",
+        "--target_update_frequency",
+        "2000",
+        "--learning_rate",
+        "1.5e-5",
+        "--replay_capacity",
+        "100000",
+        "--checkpoint_interval",
+        "100000",
+        "--resume",
+        "rainbow_target2k_5m_3500k.pth",
+        "--output",
+        "rainbow_t2k_ft_4500k.pth"
       ]
     },
     {
@@ -74,6 +83,12 @@
         "-c",
         "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa_v3.py"
       ]
+    },
+    {
+      "id": "job_12_official_best_search_v3",
+      "type": "official_eval",
+      "checkpoint": "rainbow_best_search_v3.pth",
+      "note": "3500k with NoisyNet eps scaled (1.08,1.08,1.00,1.08); proxy 462.58"
     }
   ]
 }
