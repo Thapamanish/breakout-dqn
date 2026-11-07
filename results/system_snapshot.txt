@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T17:14:25Z
+Snapshot time: 2026-11-07T18:37:52Z
 
 === nvidia-smi ===
-Sat Nov  7 17:14:25 2026       
+Sat Nov  7 18:37:52 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -9,12 +9,12 @@ Sat Nov  7 17:14:25 2026
 | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
-|   0  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
-| N/A   59C    P0            122W /  300W |                  N/A   |     N/A      Default |
+|   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
+| N/A   61C    P0            107W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
-|   1  NVIDIA A100 80GB PCIe          On  |   00000000:CA:00.0 Off |                   On |
-| N/A   57C    P0            113W /  300W |                  N/A   |     N/A      Default |
+|   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
+| N/A   61C    P0            112W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   2  NVIDIA A100 80GB PCIe          On  |   00000000:E3:00.0 Off |                   On |
@@ -29,16 +29,16 @@ Sat Nov  7 17:14:25 2026
 |      ID  ID  Dev |                Shared BAR1-Usage | SM     Unc| CE ENC  DEC  OFA  JPG |
 |                  |                                  |        ECC|                       |
 |==================+==================================+===========+=======================|
-|  0    8   0   0  |             394MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
+|  0    9   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
 |                  |               0MiB /  6132MiB    |           |                       |
 +------------------+----------------------------------+-----------+-----------------------+
-|  0    9   0   1  |             394MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
+|  1    7   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
 |                  |               0MiB /  6132MiB    |           |                       |
 +------------------+----------------------------------+-----------+-----------------------+
-|  1    8   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
+|  1   11   0   1  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
 |                  |               0MiB /  6132MiB    |           |                       |
 +------------------+----------------------------------+-----------+-----------------------+
-|  2   14   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
+|  2    7   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
 |                  |               0MiB /  6132MiB    |           |                       |
 +------------------+----------------------------------+-----------+-----------------------+
 
@@ -47,19 +47,12 @@ Sat Nov  7 17:14:25 2026
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|    0    8    0              388      C   python3                                 352MiB |
-|    0    9    0              444      C   python3                                 352MiB |
+|  No running processes found                                                             |
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
-jovyan        82      50  0 17:04 ?        00:00:03 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
-jovyan       326     315  0 17:13 pts/0    00:00:00 python3 auto_runner.py
-jovyan       388     326 86 17:14 pts/0    00:00:21 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
-jovyan       444     326 94 17:14 pts/0    00:00:19 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
-jovyan       511     388 30 17:14 pts/0    00:00:05 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
-jovyan       512     388 30 17:14 pts/0    00:00:05 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
-jovyan       531     444 30 17:14 pts/0    00:00:04 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
-jovyan       532     444 30 17:14 pts/0    00:00:04 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
+jovyan        82      50  0 18:30 ?        00:00:02 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
+jovyan       186     167  1 18:37 pts/0    00:00:00 python3 auto_runner.py
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -103,6 +96,10 @@ jovyan       532     444 30 17:14 pts/0    00:00:04 python3 rainbow_train.py --w
 -rw-r--r-- 1 jovyan users 129M Nov  5 05:10 rainbow_smoke_20k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  5 05:11 rainbow_smoke_25k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  5 05:11 rainbow_smoke.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t1k_ft_5m_3600k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t1k_ft_5m.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m_3600k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 00:26 rainbow_target2k_1500k_1000k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 00:43 rainbow_target2k_1500k_1250k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 01:01 rainbow_target2k_1500k_1500k.pth
