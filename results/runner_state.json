@@ -4,7 +4,8 @@
     "job_02_finetune_3500k_lr15e6",
     "job_03_finetune_3500k_t1k",
     "job_04_screen_mu_and_fixed",
-    "job_06_screen_top_mu"
+    "job_06_screen_top_mu",
+    "job_07_finetune_3500k_safe"
   ],
   "current_task": "idle",
   "last_heartbeat": "2026-11-07T18:37:52Z",
@@ -64,6 +65,34 @@
       "log_file": "logs/t1k_ft_lr25e6.log",
       "pid": 444,
       "started_at": "2026-11-07T17:14:06Z"
+    },
+    "job_07_finetune_3500k_safe": {
+      "cmd": [
+        "python3",
+        "rainbow_train.py",
+        "--workers",
+        "2",
+        "--max_steps",
+        "4500000",
+        "--n_step",
+        "1",
+        "--target_update_frequency",
+        "2000",
+        "--learning_rate",
+        "1.5e-5",
+        "--replay_capacity",
+        "100000",
+        "--checkpoint_interval",
+        "100000",
+        "--resume",
+        "rainbow_target2k_5m_3500k.pth",
+        "--output",
+        "rainbow_t2k_ft_4500k.pth"
+      ],
+      "gpu": 0,
+      "log_file": "logs/t2k_ft_safe.log",
+      "pid": 466,
+      "started_at": "2026-11-07T18:49:51Z"
     }
   },
   "started_at": "2026-11-07T06:28:17Z",
