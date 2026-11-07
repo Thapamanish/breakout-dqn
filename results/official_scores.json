@@ -3,6 +3,12 @@
     "mean": 346.88,
     "note": "Earlier PER 10M"
   },
+  "rainbow_best_search.pth": {
+    "elapsed_sec": 1612.37,
+    "evaluated_at": "2026-11-07T22:29:51Z",
+    "mean": 459.3,
+    "note": "3500k with NoisyNet eps scaled (1.05,1.05,1.00,1.05); proxy 459.30"
+  },
   "rainbow_c51_noisy_5m.pth": {
     "mean": 359.5,
     "note": "5M baseline (target update 8000)"
