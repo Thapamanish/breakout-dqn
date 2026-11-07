@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T19:52:05Z
+Snapshot time: 2026-11-07T20:00:27Z
 
 === nvidia-smi ===
-Sat Nov  7 19:52:05 2026       
+Sat Nov  7 20:00:27 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,15 +10,15 @@ Sat Nov  7 19:52:05 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
-| N/A   65C    P0            122W /  300W |                  N/A   |     N/A      Default |
+| N/A   62C    P0            120W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
-| N/A   57C    P0            107W /  300W |                  N/A   |     N/A      Default |
+| N/A   55C    P0            105W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   2  NVIDIA A100 80GB PCIe          On  |   00000000:E3:00.0 Off |                   On |
-| N/A   58C    P0            111W /  300W |                  N/A   |     N/A      Default |
+| N/A   56C    P0            108W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -53,9 +53,9 @@ Sat Nov  7 19:52:05 2026
 === Running Python Processes ===
 jovyan        82      50  0 18:30 ?        00:00:04 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan       186     167  0 18:37 pts/0    00:00:04 python3 auto_runner.py
-jovyan       466     186 91 18:49 pts/0    00:56:48 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
-jovyan       554     466  9 18:49 pts/0    00:05:40 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
-jovyan       555     466  9 18:49 pts/0    00:05:36 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
+jovyan       466     186 91 18:49 pts/0    01:04:32 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
+jovyan       554     466  9 18:49 pts/0    00:06:22 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
+jovyan       555     466  8 18:49 pts/0    00:06:16 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -108,7 +108,8 @@ jovyan       555     466  9 18:49 pts/0    00:05:36 python3 rainbow_train.py --w
 -rw-r--r-- 1 jovyan users 129M Nov  7 19:29 rainbow_t2k_ft_4500k_4000k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 19:36 rainbow_t2k_ft_4500k_4100k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 19:44 rainbow_t2k_ft_4500k_4200k.pth
--rw-r--r-- 1 jovyan users 129M Nov  7 19:44 rainbow_t2k_ft_4500k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 19:53 rainbow_t2k_ft_4500k_4300k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 19:53 rainbow_t2k_ft_4500k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m_3600k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 00:26 rainbow_target2k_1500k_1000k.pth
