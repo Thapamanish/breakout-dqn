@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T18:37:52Z
+Snapshot time: 2026-11-07T18:41:59Z
 
 === nvidia-smi ===
-Sat Nov  7 18:37:52 2026       
+Sat Nov  7 18:41:59 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,15 +10,15 @@ Sat Nov  7 18:37:52 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
-| N/A   61C    P0            107W /  300W |                  N/A   |     N/A      Default |
+| N/A   64C    P0            110W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
-| N/A   61C    P0            112W /  300W |                  N/A   |     N/A      Default |
+| N/A   62C    P0            112W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   2  NVIDIA A100 80GB PCIe          On  |   00000000:E3:00.0 Off |                   On |
-| N/A   63C    P0            117W /  300W |                  N/A   |     N/A      Default |
+| N/A   64C    P0            119W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -51,8 +51,8 @@ Sat Nov  7 18:37:52 2026
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
-jovyan        82      50  0 18:30 ?        00:00:02 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
-jovyan       186     167  1 18:37 pts/0    00:00:00 python3 auto_runner.py
+jovyan        82      50  0 18:30 ?        00:00:03 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
+jovyan       186     167  1 18:37 pts/0    00:00:02 python3 auto_runner.py
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth

@@ -5,7 +5,7 @@
     "job_03_finetune_3500k_t1k",
     "job_04_screen_mu_and_fixed"
   ],
-  "current_task": "job job_05_screen_mu_gpu2: shell",
+  "current_task": "eval_proxy on rainbow_t2k_ft_5m_3600k.pth (GPU None)",
   "last_heartbeat": "2026-11-07T18:37:52Z",
   "spawned_pids": {
     "job_02_finetune_3500k_lr15e6": {

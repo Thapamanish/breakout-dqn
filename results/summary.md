@@ -1,8 +1,8 @@
 # Automated Experiment & Evaluation Summary
 
-Last updated: `2026-11-07T18:37:53Z`  
+Last updated: `2026-11-07T18:41:59Z`  
 Runner status: `running`  
-Current task: `job job_05_screen_mu_gpu2: shell`
+Current task: `eval_proxy on rainbow_t2k_ft_5m_3600k.pth (GPU None)`
 
 ## Official 100-Episode Evaluations
 
@@ -62,6 +62,8 @@ Current task: `job job_05_screen_mu_gpu2: shell`
 | `rainbow_n3_t2k_1500k_1500k.pth` | **57.26** | `[100.0, 53.0, 53.0, 53.0, 100.0, 39.0, 100.0, 53.0, 48.0]` | 2026-11-07T06:36:23Z |
 | `rainbow_smoke_20k.pth` | **2.20** | `[0.0, 0.0, 0.0, 0.0, 0.0, 11.0, 0.0, 0.0, 0.0]` | 2026-11-07T06:48:08Z |
 | `rainbow_smoke_25k.pth` | **2.00** | `[2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]` | 2026-11-07T06:48:21Z |
+| `rainbow_t1k_ft_5m_3600k.pth` | **357.78** | `[390.0, 299.0, 299.0, 299.0, 390.0, 343.0, 390.0, 299.0, 419.0]` | 2026-11-07T18:38:37Z |
+| `rainbow_t2k_ft_5m_3600k.pth` | **270.12** | `[343.0, 139.0, 139.0, 139.0, 343.0, 331.0, 343.0, 139.0, 339.0]` | 2026-11-07T18:41:59Z |
 | `rainbow_target2k_1500k.pth` | **147.98** | `[59.0, 76.0, 76.0, 76.0, 59.0, 62.0, 59.0, 76.0, 354.0]` | 2026-11-07T06:48:56Z |
 | `rainbow_target2k_1500k_250k.pth` | **6.00** | `-` | - |
 | `rainbow_target2k_1500k_500k.pth` | **13.16** | `-` | - |
