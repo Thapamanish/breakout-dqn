@@ -7,7 +7,7 @@
     "job_06_screen_top_mu",
     "job_07_finetune_3500k_safe"
   ],
-  "current_task": "idle",
+  "current_task": "eval_proxy on rainbow_t2k_ft_4500k_4100k.pth (GPU None)",
   "last_heartbeat": "2026-11-07T19:30:45Z",
   "spawned_pids": {
     "job_02_finetune_3500k_lr15e6": {
