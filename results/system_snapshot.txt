@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T23:45:10Z
+Snapshot time: 2026-11-07T23:46:00Z
 
 === nvidia-smi ===
-Sat Nov  7 23:45:10 2026       
+Sat Nov  7 23:46:00 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -53,6 +53,7 @@ Sat Nov  7 23:45:10 2026
 === Running Python Processes ===
 jovyan        82      50  0 18:30 ?        00:00:14 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan      2618     158  0 21:04 pts/0    00:00:02 python3 auto_runner.py
+jovyan      4347    2618 99 23:45 pts/0    00:00:01 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -225,6 +226,9 @@ proxy: 0.00
 == rainbow_target2k_5m_5000k
 scores [387.0, 154.0, 154.0, 154.0, 387.0, 116.0, 387.0, 154.0, 385.0]
 proxy: 253.02
+
+
+=== logs/gentle_ft.log (last 60 lines) ===
 
 
 === logs/n3_t2k_1500k.log (last 60 lines) ===

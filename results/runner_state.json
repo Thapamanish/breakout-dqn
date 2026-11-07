@@ -10,7 +10,8 @@
     "job_09_search_noisy_swa_v2",
     "job_10_official_best_search",
     "job_11_search_noisy_swa_v3",
-    "job_12_official_best_search_v3"
+    "job_12_official_best_search_v3",
+    "job_13_gentle_finetune_3500k"
   ],
   "current_task": "idle",
   "last_heartbeat": "2026-11-07T23:45:10Z",
@@ -98,6 +99,36 @@
       "log_file": "logs/t2k_ft_safe.log",
       "pid": 466,
       "started_at": "2026-11-07T18:49:51Z"
+    },
+    "job_13_gentle_finetune_3500k": {
+      "cmd": [
+        "python3",
+        "rainbow_train.py",
+        "--workers",
+        "2",
+        "--max_steps",
+        "3800000",
+        "--n_step",
+        "1",
+        "--target_update_frequency",
+        "1000",
+        "--learning_rate",
+        "5e-6",
+        "--replay_capacity",
+        "100000",
+        "--learning_starts",
+        "80000",
+        "--checkpoint_interval",
+        "25000",
+        "--resume",
+        "rainbow_target2k_5m_3500k.pth",
+        "--output",
+        "rainbow_gentle_3800k.pth"
+      ],
+      "gpu": 0,
+      "log_file": "logs/gentle_ft.log",
+      "pid": 4347,
+      "started_at": "2026-11-07T23:46:00Z"
     }
   },
   "started_at": "2026-11-07T06:28:17Z",
