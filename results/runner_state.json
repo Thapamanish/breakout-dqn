@@ -11,7 +11,7 @@
     "job_10_official_best_search",
     "job_11_search_noisy_swa_v3"
   ],
-  "current_task": "idle",
+  "current_task": "official 100-ep eval on rainbow_best_search_v3.pth (GPU None)",
   "last_heartbeat": "2026-11-07T23:16:06Z",
   "spawned_pids": {
     "job_02_finetune_3500k_lr15e6": {
