@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T20:04:23Z
+Snapshot time: 2026-11-07T20:11:13Z
 
 === nvidia-smi ===
-Sat Nov  7 20:04:23 2026       
+Sat Nov  7 20:11:13 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,15 +10,15 @@ Sat Nov  7 20:04:23 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
-| N/A   63C    P0            122W /  300W |                  N/A   |     N/A      Default |
+| N/A   61C    P0            108W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
-| N/A   55C    P0            105W /  300W |                  N/A   |     N/A      Default |
+| N/A   56C    P0            106W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   2  NVIDIA A100 80GB PCIe          On  |   00000000:E3:00.0 Off |                   On |
-| N/A   56C    P0            108W /  300W |                  N/A   |     N/A      Default |
+| N/A   56C    P0            109W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -29,7 +29,7 @@ Sat Nov  7 20:04:23 2026
 |      ID  ID  Dev |                Shared BAR1-Usage | SM     Unc| CE ENC  DEC  OFA  JPG |
 |                  |                                  |        ECC|                       |
 |==================+==================================+===========+=======================|
-|  0    9   0   0  |             390MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
+|  0    9   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
 |                  |               0MiB /  6132MiB    |           |                       |
 +------------------+----------------------------------+-----------+-----------------------+
 |  1    7   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
@@ -47,15 +47,12 @@ Sat Nov  7 20:04:23 2026
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|    0    9    0              466      C   python3                                 348MiB |
+|  No running processes found                                                             |
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
 jovyan        82      50  0 18:30 ?        00:00:05 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan       186     167  0 18:37 pts/0    00:00:04 python3 auto_runner.py
-jovyan       466     186 91 18:49 pts/0    01:08:05 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
-jovyan       554     466  9 18:49 pts/0    00:06:43 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
-jovyan       555     466  8 18:49 pts/0    00:06:37 python3 rainbow_train.py --workers 2 --max_steps 4500000 --n_s
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -110,7 +107,8 @@ jovyan       555     466  8 18:49 pts/0    00:06:37 python3 rainbow_train.py --w
 -rw-r--r-- 1 jovyan users 129M Nov  7 19:44 rainbow_t2k_ft_4500k_4200k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 19:53 rainbow_t2k_ft_4500k_4300k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 20:02 rainbow_t2k_ft_4500k_4400k.pth
--rw-r--r-- 1 jovyan users 129M Nov  7 20:02 rainbow_t2k_ft_4500k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 20:09 rainbow_t2k_ft_4500k_4500k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  7 20:09 rainbow_t2k_ft_4500k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m_3600k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 17:20 rainbow_t2k_ft_5m.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 00:26 rainbow_target2k_1500k_1000k.pth
@@ -260,6 +258,17 @@ A.L.E: Arcade Learning Environment (version 0.12.0+0706845)
 [Powered by Stella]
 Rainbow-lite on cuda; workers=2; C51 atoms=51; n-step=1; target updates=2000
 Resumed rainbow_target2k_5m_3500k.pth at 3500000 environment steps (lr=1.5e-05)
+Steps 3600000/4500000 | replay 100000 | loss 2.4087 | saved rainbow_t2k_ft_4500k_3600k.pth
+Steps 3700000/4500000 | replay 100000 | loss 2.2356 | saved rainbow_t2k_ft_4500k_3700k.pth
+Steps 3800000/4500000 | replay 100000 | loss 2.2603 | saved rainbow_t2k_ft_4500k_3800k.pth
+Steps 3900000/4500000 | replay 100000 | loss 2.3976 | saved rainbow_t2k_ft_4500k_3900k.pth
+Steps 4000000/4500000 | replay 100000 | loss 2.2617 | saved rainbow_t2k_ft_4500k_4000k.pth
+Steps 4100000/4500000 | replay 100000 | loss 2.3293 | saved rainbow_t2k_ft_4500k_4100k.pth
+Steps 4200000/4500000 | replay 100000 | loss 2.3679 | saved rainbow_t2k_ft_4500k_4200k.pth
+Steps 4300000/4500000 | replay 100000 | loss 2.0694 | saved rainbow_t2k_ft_4500k_4300k.pth
+Steps 4400000/4500000 | replay 100000 | loss 2.3788 | saved rainbow_t2k_ft_4500k_4400k.pth
+Steps 4500000/4500000 | replay 100000 | loss 2.1902 | saved rainbow_t2k_ft_4500k_4500k.pth
+Rainbow-lite complete at 4500000 steps; saved rainbow_t2k_ft_4500k.pth
 
 
 === logs/target2k_5m.log (last 60 lines) ===
