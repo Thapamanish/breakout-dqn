@@ -89,6 +89,26 @@
       "type": "official_eval",
       "checkpoint": "rainbow_best_search_v3.pth",
       "note": "3500k with NoisyNet eps scaled (1.08,1.08,1.00,1.08); proxy 462.58"
+    },
+    {
+      "id": "job_13_gentle_finetune_3500k",
+      "type": "train_bg",
+      "gpu": 0,
+      "log_file": "logs/gentle_ft.log",
+      "cmd": [
+        "python3",
+        "rainbow_train.py",
+        "--workers", "2",
+        "--max_steps", "3800000",
+        "--n_step", "1",
+        "--target_update_frequency", "1000",
+        "--learning_rate", "5e-6",
+        "--replay_capacity", "100000",
+        "--learning_starts", "80000",
+        "--checkpoint_interval", "25000",
+        "--resume", "rainbow_target2k_5m_3500k.pth",
+        "--output", "rainbow_gentle_3800k.pth"
+      ]
     }
   ]
 }
