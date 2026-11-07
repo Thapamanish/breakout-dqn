@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T21:35:13Z
+Snapshot time: 2026-11-07T21:47:19Z
 
 === nvidia-smi ===
-Sat Nov  7 21:35:13 2026       
+Sat Nov  7 21:47:19 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,11 +10,11 @@ Sat Nov  7 21:35:13 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
-| N/A   61C    P0            108W /  300W |                  N/A   |     N/A      Default |
+| N/A   62C    P0            109W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
-| N/A   60C    P0            109W /  300W |                  N/A   |     N/A      Default |
+| N/A   58C    P0            107W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   2  NVIDIA A100 80GB PCIe          On  |   00000000:E3:00.0 Off |                   On |
@@ -51,11 +51,12 @@ Sat Nov  7 21:35:13 2026
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
-jovyan        82      50  0 18:30 ?        00:00:08 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
+jovyan        82      50  0 18:30 ?        00:00:09 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan      2618     158  0 21:04 pts/0    00:00:00 python3 auto_runner.py
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
+-rw-r--r-- 1 jovyan users  78M Nov  7 21:47 rainbow_best_search.pth
 -rw-r--r-- 1 jovyan users 129M Nov  5 06:28 rainbow_c51_noisy_5m_1000k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  5 06:46 rainbow_c51_noisy_5m_1250k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  5 07:04 rainbow_c51_noisy_5m_1500k.pth
