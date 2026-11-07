@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T17:13:58Z
+Snapshot time: 2026-11-07T17:14:02Z
 
 === nvidia-smi ===
-Sat Nov  7 17:13:58 2026       
+Sat Nov  7 17:14:02 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -53,6 +53,7 @@ Sat Nov  7 17:13:58 2026
 === Running Python Processes ===
 jovyan        82      50  0 17:04 ?        00:00:03 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan       326     315  0 17:13 pts/0    00:00:00 python3 auto_runner.py
+jovyan       388     326 99 17:14 pts/0    00:00:01 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -222,6 +223,9 @@ Steps 1000000/1500000 | replay 100000 | loss 2.0778 | saved rainbow_n3_t2k_1500k
 Steps 1250000/1500000 | replay 100000 | loss 0.7989 | saved rainbow_n3_t2k_1500k_1250k.pth
 Steps 1500000/1500000 | replay 100000 | loss 2.0163 | saved rainbow_n3_t2k_1500k_1500k.pth
 Rainbow-lite complete at 1500000 steps; saved rainbow_n3_t2k_1500k.pth
+
+
+=== logs/t2k_ft_lr15e6.log (last 60 lines) ===
 
 
 === logs/target2k_5m.log (last 60 lines) ===
