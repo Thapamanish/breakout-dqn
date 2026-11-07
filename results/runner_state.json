@@ -1,5 +1,7 @@
 {
-  "completed_jobs": [],
+  "completed_jobs": [
+    "job_01_dedup_runner"
+  ],
   "current_task": "idle",
   "last_heartbeat": "2026-11-07T17:13:53Z",
   "started_at": "2026-11-07T06:28:17Z",
