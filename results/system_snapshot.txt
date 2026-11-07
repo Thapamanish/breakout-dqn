@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T17:14:20Z
+Snapshot time: 2026-11-07T17:14:25Z
 
 === nvidia-smi ===
-Sat Nov  7 17:14:20 2026       
+Sat Nov  7 17:14:25 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -54,12 +54,12 @@ Sat Nov  7 17:14:20 2026
 === Running Python Processes ===
 jovyan        82      50  0 17:04 ?        00:00:03 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan       326     315  0 17:13 pts/0    00:00:00 python3 auto_runner.py
-jovyan       388     326 91 17:14 pts/0    00:00:18 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
-jovyan       444     326 99 17:14 pts/0    00:00:16 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
-jovyan       511     388 29 17:14 pts/0    00:00:03 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
-jovyan       512     388 29 17:14 pts/0    00:00:03 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
-jovyan       531     444 30 17:14 pts/0    00:00:02 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
-jovyan       532     444 29 17:14 pts/0    00:00:02 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
+jovyan       388     326 86 17:14 pts/0    00:00:21 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
+jovyan       444     326 94 17:14 pts/0    00:00:19 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
+jovyan       511     388 30 17:14 pts/0    00:00:05 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
+jovyan       512     388 30 17:14 pts/0    00:00:05 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
+jovyan       531     444 30 17:14 pts/0    00:00:04 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
+jovyan       532     444 30 17:14 pts/0    00:00:04 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
