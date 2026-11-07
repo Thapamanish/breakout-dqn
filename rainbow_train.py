@@ -149,9 +149,11 @@ def main():
         online.load_state_dict(checkpoint['online_net'])
         target.load_state_dict(checkpoint['target_net'])
         optimizer.load_state_dict(checkpoint['optimizer'])
+        for param_group in optimizer.param_groups:
+            param_group['lr'] = args.learning_rate
         steps = int(checkpoint['total_steps'])
         gradients = int(checkpoint['gradient_steps'])
-        print(f'Resumed {args.resume} at {steps} environment steps')
+        print(f'Resumed {args.resume} at {steps} environment steps (lr={args.learning_rate})')
     online.train()
     target.train()
     replay = PrioritizedReplayBuffer(args.replay_capacity, args.per_alpha)

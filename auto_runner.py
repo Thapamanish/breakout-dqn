@@ -262,7 +262,7 @@ def capture_snapshot():
 def git_sync(commit_message):
     """Stage results/, commit if changed, pull --rebase, and push to origin."""
     try:
-        run_cmd(["git", "add", "-f", "results/"], timeout=20)
+        run_cmd(["git", "add", "results/"], timeout=20)
         status = run_cmd(["git", "status", "--porcelain", "results/"], timeout=20)
         if status.stdout.strip():
             commit_res = run_cmd(
@@ -566,19 +566,21 @@ def main():
                     git_sync("Complete batch of proxy screenings")
                     last_snapshot_push = time.time()
 
-            # 2. Check if any target2k / n3_t2k checkpoint beats the best official target2k score
+            # 2. Check if any rainbow checkpoint beats the best official score
             best_target2k_official = max(
                 [BASELINE_OFFICIAL_THRESHOLD]
                 + [
                     float(info.get("mean", 0.0))
                     for ckpt, info in officials.items()
-                    if ckpt.startswith("rainbow_target2k") or ckpt.startswith("rainbow_n3_t2k")
+                    if ckpt.startswith("rainbow_")
                 ]
             )
             candidates = [
                 (float(info.get("proxy", 0.0)), ckpt)
                 for ckpt, info in proxies.items()
-                if (ckpt.startswith("rainbow_target2k_5m_") or ckpt.startswith("rainbow_n3_t2k_"))
+                if ckpt.startswith("rainbow_")
+                and not ckpt.startswith("rainbow_c51_noisy_5m_")
+                and not ckpt.startswith("rainbow_n3_1500k_")
                 and ckpt not in officials
                 and float(info.get("proxy", 0.0)) > best_target2k_official
             ]

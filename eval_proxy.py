@@ -29,10 +29,10 @@ def main():
 
     scores = []
     env.reset(seed=OFFICIAL_SEED)
-    truncated = False
     try:
         for _ in range(9):
             episode_reward = 0.0
+            truncated = False
             for _ in range(5):
                 state = env.reset()
                 agent.init_game_setting()
