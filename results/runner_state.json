@@ -2,7 +2,8 @@
   "completed_jobs": [
     "job_01_dedup_runner",
     "job_02_finetune_3500k_lr15e6",
-    "job_03_finetune_3500k_t1k"
+    "job_03_finetune_3500k_t1k",
+    "job_04_screen_mu_and_fixed"
   ],
   "current_task": "idle",
   "last_heartbeat": "2026-11-07T17:13:53Z",

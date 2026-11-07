@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T17:14:06Z
+Snapshot time: 2026-11-07T17:14:20Z
 
 === nvidia-smi ===
-Sat Nov  7 17:14:06 2026       
+Sat Nov  7 17:14:20 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,7 +10,7 @@ Sat Nov  7 17:14:06 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
-| N/A   59C    P0            108W /  300W |                  N/A   |     N/A      Default |
+| N/A   59C    P0            122W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:CA:00.0 Off |                   On |
@@ -29,10 +29,10 @@ Sat Nov  7 17:14:06 2026
 |      ID  ID  Dev |                Shared BAR1-Usage | SM     Unc| CE ENC  DEC  OFA  JPG |
 |                  |                                  |        ECC|                       |
 |==================+==================================+===========+=======================|
-|  0    8   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
+|  0    8   0   0  |             394MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
 |                  |               0MiB /  6132MiB    |           |                       |
 +------------------+----------------------------------+-----------+-----------------------+
-|  0    9   0   1  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
+|  0    9   0   1  |             394MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
 |                  |               0MiB /  6132MiB    |           |                       |
 +------------------+----------------------------------+-----------+-----------------------+
 |  1    8   0   0  |              34MiB /  9728MiB    | 14      0 |  1   0    0    0    0 |
@@ -47,14 +47,19 @@ Sat Nov  7 17:14:06 2026
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|  No running processes found                                                             |
+|    0    8    0              388      C   python3                                 352MiB |
+|    0    9    0              444      C   python3                                 352MiB |
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
 jovyan        82      50  0 17:04 ?        00:00:03 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan       326     315  0 17:13 pts/0    00:00:00 python3 auto_runner.py
-jovyan       388     326 99 17:14 pts/0    00:00:07 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
-jovyan       444     326 99 17:14 pts/0    00:00:02 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
+jovyan       388     326 91 17:14 pts/0    00:00:18 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
+jovyan       444     326 99 17:14 pts/0    00:00:16 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
+jovyan       511     388 29 17:14 pts/0    00:00:03 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
+jovyan       512     388 29 17:14 pts/0    00:00:03 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 2000 --learning_rate 1.5e-5 --replay_cap
+jovyan       531     444 30 17:14 pts/0    00:00:02 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
+jovyan       532     444 29 17:14 pts/0    00:00:02 python3 rainbow_train.py --workers 2 --max_steps 5000000 --n_step 1 --target_update_frequency 1000 --learning_rate 2.5e-5 --replay_cap
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -227,9 +232,17 @@ Rainbow-lite complete at 1500000 steps; saved rainbow_n3_t2k_1500k.pth
 
 
 === logs/t1k_ft_lr25e6.log (last 60 lines) ===
+A.L.E: Arcade Learning Environment (version 0.12.0+0706845)
+[Powered by Stella]
+Rainbow-lite on cuda; workers=2; C51 atoms=51; n-step=1; target updates=1000
+Resumed rainbow_target2k_5m_3500k.pth at 3500000 environment steps (lr=2.5e-05)
 
 
 === logs/t2k_ft_lr15e6.log (last 60 lines) ===
+A.L.E: Arcade Learning Environment (version 0.12.0+0706845)
+[Powered by Stella]
+Rainbow-lite on cuda; workers=2; C51 atoms=51; n-step=1; target updates=2000
+Resumed rainbow_target2k_5m_3500k.pth at 3500000 environment steps (lr=1.5e-05)
 
 
 === logs/target2k_5m.log (last 60 lines) ===
