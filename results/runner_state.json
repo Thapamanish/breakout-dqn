@@ -7,8 +7,8 @@
     "job_06_screen_top_mu",
     "job_07_finetune_3500k_safe"
   ],
-  "current_task": "idle",
-  "last_heartbeat": "2026-11-07T20:11:18Z",
+  "current_task": "job job_08_search_noisy_swa: shell",
+  "last_heartbeat": "2026-11-07T21:04:13Z",
   "spawned_pids": {
     "job_02_finetune_3500k_lr15e6": {
       "cmd": [
