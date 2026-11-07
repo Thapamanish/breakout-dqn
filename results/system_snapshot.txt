@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-07T23:46:00Z
+Snapshot time: 2026-11-07T23:46:04Z
 
 === nvidia-smi ===
-Sat Nov  7 23:46:00 2026       
+Sat Nov  7 23:46:04 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,7 +10,7 @@ Sat Nov  7 23:46:00 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
-| N/A   62C    P0            109W /  300W |                  N/A   |     N/A      Default |
+| N/A   62C    P0            108W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
@@ -47,13 +47,13 @@ Sat Nov  7 23:46:00 2026
 |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
-|  No running processes found                                                             |
+|    0    9    0             4347      C   python3                                  20MiB |
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
 jovyan        82      50  0 18:30 ?        00:00:14 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
 jovyan      2618     158  0 21:04 pts/0    00:00:02 python3 auto_runner.py
-jovyan      4347    2618 99 23:45 pts/0    00:00:01 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
+jovyan      4347    2618 99 23:45 pts/0    00:00:07 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
