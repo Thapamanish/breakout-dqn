@@ -1,13 +1,14 @@
 # Automated Experiment & Evaluation Summary
 
-Last updated: `2026-11-07T23:17:43Z`  
+Last updated: `2026-11-07T23:45:02Z`  
 Runner status: `running`  
-Current task: `official 100-ep eval on rainbow_best_search_v3.pth (GPU None)`
+Current task: `idle`
 
 ## Official 100-Episode Evaluations
 
 | Checkpoint | Official Mean | Proxy | Notes |
 | --- | ---: | ---: | --- |
+| `rainbow_best_search_v3.pth` | **462.58** | - | 3500k with NoisyNet eps scaled (1.08,1.08,1.00,1.08); proxy 462.58 |
 | `rainbow_best_search.pth` | **459.30** | - | 3500k with NoisyNet eps scaled (1.05,1.05,1.00,1.05); proxy 459.30 |
 | `rainbow_target2k_5m_3500k.pth` | **446.30** | 446.30 | Auto-triggered (proxy 446.30 > 277.16) |
 | `rainbow_c51_noisy_5m.pth` | **359.50** | - | 5M baseline (target update 8000) |
