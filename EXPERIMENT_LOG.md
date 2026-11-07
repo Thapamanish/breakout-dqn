@@ -55,21 +55,20 @@ Implemented and trained through `agent_dqn.py`, `dqn_model.py`, and
 2. **`P2-B` (`target_update_frequency=2000`)**: Decisively succeeded (`E7`, `E9`),
    reaching **`446.30`** official 100-episode mean at 3.5M steps.
 
-### P3 — Stabilizing late-game play from `rainbow_target2k_5m_3500k.pth` toward 723
+### Confirmed Official 100-Episode Results
 
-Analysis of `rainbow_target2k_5m_3500k.pth` (`446.30`) reveals two high-leverage
-bottlenecks:
-1. **NoisyNet test-time noise freeze**: `Agent_DQN._build_networks` calls
-   `self.target_net.eval()` but leaves `self.online_net` in training mode
-   (`self.online_net.training == True`). As a result, `NoisyLinear.forward`
-   uses `weight_mu + weight_sigma * weight_epsilon` with the single random
-   `weight_epsilon` vector saved in the checkpoint buffer at the moment of
-   checkpointing.
-2. **Late-game learning rate & replay stability**: After 3.5M steps at
-   `lr=6.25e-5` and `replay_capacity=100,000`, policies oscillate between 250K
-   checkpoints (`3500k`: 446.30, `3750k`: 251.82, `4000k`: 341.92). Fine-tuning
-   from `rainbow_target2k_5m_3500k.pth` with a reduced learning rate (`1.5e-5`),
-   larger replay buffer (`200,000`), and denser 50K checkpointing allows us to
-   capture peak second-wall trajectories while zeroing saved `weight_epsilon`
-   buffers for noiseless deterministic evaluation.
+| Rank | Model Checkpoint | Official 100-Ep Mean | Method / Configuration |
+| :--- | :--- | :---: | :--- |
+| **1** | **`rainbow_best_search_v3.pth`** | **`462.58`** | Layerwise NoisyNet scale `(1.08, 1.08, 1.00, 1.08)` on 3500k base |
+| 2 | `rainbow_best_search.pth` | `459.30` | Layerwise NoisyNet scale `(1.05, 1.05, 1.00, 1.05)` on 3500k base |
+| 3 | `rainbow_target2k_5m_3500k.pth` | `446.30` | Rainbow-lite C51, `n=1, target_update=2000`, 3.5M steps |
+| 4 | `rainbow_c51_noisy_5m.pth` | `359.50` | Rainbow-lite C51 baseline (`target_update=8000`), 5.0M steps |
+| 5 | `per_finetune_10m.pth` | `346.88` | Double Dueling DQN + PER, 10M steps |
+
+### Active Experiment (`E13`): `job_13_gentle_finetune_3500k`
+- **Starting Base:** `rainbow_target2k_5m_3500k.pth`
+- **Replay Warmup:** 80,000 transitions collected before taking any gradient steps (preserves 3500k expert demonstrations).
+- **Learning Rate:** `5e-6` (1/12th of initial rate) with `target_update_frequency = 1000` gradient steps.
+- **Checkpoint Interval:** Every 25,000 environment steps (`3525k` .. `3800k`).
+- **Autonomous Trigger:** Auto-screened by `eval_proxy.py` and auto-promoted to official 100-episode evaluation if exceeding `462.58`.
 
