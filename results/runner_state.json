@@ -5,9 +5,10 @@
     "job_03_finetune_3500k_t1k",
     "job_04_screen_mu_and_fixed",
     "job_06_screen_top_mu",
-    "job_07_finetune_3500k_safe"
+    "job_07_finetune_3500k_safe",
+    "job_08_search_noisy_swa"
   ],
-  "current_task": "job job_08_search_noisy_swa: shell",
+  "current_task": "idle",
   "last_heartbeat": "2026-11-07T21:04:13Z",
   "spawned_pids": {
     "job_02_finetune_3500k_lr15e6": {

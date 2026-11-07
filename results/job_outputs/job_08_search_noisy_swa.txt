@@ -1,0 +1,10 @@
+A.L.E: Arcade Learning Environment (version 0.12.0+0706845)
+[Powered by Stella]
+Loaded trained model from rainbow_target2k_5m_3500k.pth on cuda
+Loaded base rainbow_target2k_5m_3500k.pth and 6 partner checkpoints on cuda
+=== Phase 1: Pairwise SWA Interpolations with 3500k ===
+=== Phase 2: Noise Buffer Scaling Around 3500k ===
+[scale3500k_0.80] fast_proxy=485.24 scores=[787.0, 419.0, 419.0, 419.0, 787.0, 419.0, 787.0, 419.0, 419.0] (17.5s)
+  -> EXACT 9-EP VERIFICATION [scale3500k_0.80]: proxy=404.74 scores=[422.0, 419.0, 419.0, 419.0, 422.0, 380.0, 422.0, 419.0, 394.0]
+=== Phase 3: Spherical NoisyNet Search Around 3500k ===
+=== Search Complete in 543.0s! Best: {'name': 'base_3500k', 'proxy': 446.3, 'scores': [395.0, 590.0, 590.0, 590.0, 395.0, 327.0, 395.0, 590.0, 390.0]} ===

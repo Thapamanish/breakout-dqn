@@ -1,8 +1,8 @@
 # Automated Experiment & Evaluation Summary
 
-Last updated: `2026-11-07T21:04:14Z`  
+Last updated: `2026-11-07T21:13:29Z`  
 Runner status: `running`  
-Current task: `job job_08_search_noisy_swa: shell`
+Current task: `idle`
 
 ## Official 100-Episode Evaluations
 
