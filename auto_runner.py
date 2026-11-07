@@ -469,11 +469,16 @@ def process_job_queue(proxies, officials, state):
             log(f"Started background training job {job_id} with PID {proc.pid} on GPU {gpu}")
         elif jtype == "shell":
             cmd = job.get("cmd", [])
-            res = run_cmd(cmd, timeout=job.get("timeout", 300))
             os.makedirs(JOB_OUTPUTS_DIR, exist_ok=True)
             out_path = os.path.join(JOB_OUTPUTS_DIR, f"{job_id}.txt")
+            try:
+                res = run_cmd(cmd, timeout=job.get("timeout", 300))
+                out_text = res.stdout
+            except subprocess.TimeoutExpired as exc:
+                out_text = (exc.stdout or "") + f"\n[TIMEOUT after {job.get('timeout', 300)}s]\n"
+                log(f"Job {job_id} timed out after {job.get('timeout', 300)}s; saving partial output.")
             with open(out_path, "w", encoding="utf-8") as f:
-                f.write(res.stdout)
+                f.write(out_text if isinstance(out_text, str) else out_text.decode("utf-8", errors="replace"))
 
         completed.add(job_id)
         state["completed_jobs"] = sorted(completed)
