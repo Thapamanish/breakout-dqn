@@ -58,6 +58,22 @@
         "-c",
         "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa_v2.py"
       ]
+    },
+    {
+      "id": "job_10_official_best_search",
+      "type": "official_eval",
+      "checkpoint": "rainbow_best_search.pth",
+      "note": "3500k with NoisyNet eps scaled (1.05,1.05,1.00,1.05); proxy 459.30"
+    },
+    {
+      "id": "job_11_search_noisy_swa_v3",
+      "type": "shell",
+      "timeout": 1700,
+      "cmd": [
+        "bash",
+        "-c",
+        "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa_v3.py"
+      ]
     }
   ]
 }
