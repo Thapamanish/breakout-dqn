@@ -47,26 +47,6 @@
         "--resume", "rainbow_target2k_5m_3500k.pth",
         "--output", "rainbow_t1k_ft_5m.pth"
       ]
-    },
-    {
-      "id": "job_04_screen_mu_and_fixed",
-      "type": "shell",
-      "timeout": 1800,
-      "cmd": [
-        "bash",
-        "-c",
-        "CUDA_VISIBLE_DEVICES=3 python3 screen_candidates.py"
-      ]
-    },
-    {
-      "id": "job_05_screen_mu_gpu2",
-      "type": "shell",
-      "timeout": 1800,
-      "cmd": [
-        "bash",
-        "-c",
-        "CUDA_VISIBLE_DEVICES=2 python3 screen_candidates.py"
-      ]
     }
   ]
 }
