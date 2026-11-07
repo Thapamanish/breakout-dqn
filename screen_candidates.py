@@ -65,34 +65,16 @@ def main():
     env = Environment("BreakoutNoFrameskip-v4", args, atari_wrapper=True, test=True)
     agent = Agent_DQN(env, args)
 
-    results = {"fixed_proxy": {}, "noiseless_mu": {}}
+    results = {"noiseless_mu": {}}
 
-    # Part 1: Re-screen checkpoints affected by outer-loop truncated bug
-    for step in [3250, 4250, 4500, 4750]:
+    # Screen noiseless mean (weight_epsilon=0, bias_epsilon=0) on top checkpoints (2500k, 3500k, 4000k, 5000k)
+    for step in [2500, 3500, 4000, 5000]:
         ckpt_name = f"rainbow_target2k_5m_{step}k.pth"
         ckpt_path = os.path.join(REPO_DIR, ckpt_name)
         if not os.path.exists(ckpt_path):
             continue
         t0 = time.time()
-        ckpt = torch.load(ckpt_path, map_location=agent.device)
-        agent.online_net.load_state_dict(ckpt["online_net"])
-        proxy, scores = evaluate_agent_proxy(agent, env)
-        elapsed = round(time.time() - t0, 2)
-        print(f"[fixed_proxy] {ckpt_name}: proxy={proxy:.2f} scores={scores} ({elapsed}s)", flush=True)
-        results["fixed_proxy"][ckpt_name] = {
-            "proxy": proxy,
-            "scores": scores,
-            "elapsed_sec": elapsed,
-        }
-
-    # Part 2: Screen noiseless mean (weight_epsilon=0, bias_epsilon=0) across 2500k..5000k
-    for step in [2500, 2750, 3000, 3250, 3500, 3750, 4000, 4250, 4500, 4750, 5000]:
-        ckpt_name = f"rainbow_target2k_5m_{step}k.pth"
-        ckpt_path = os.path.join(REPO_DIR, ckpt_name)
-        if not os.path.exists(ckpt_path):
-            continue
-        t0 = time.time()
-        ckpt = torch.load(ckpt_path, map_location=agent.device)
+        ckpt = torch.load(ckpt_path, map_location="cpu")
         mu_sd = zero_noisy_buffers(ckpt["online_net"])
         agent.online_net.load_state_dict(mu_sd)
         proxy, scores = evaluate_agent_proxy(agent, env)
@@ -111,6 +93,7 @@ def main():
                 new_ckpt["online_net"] = mu_sd
                 torch.save(new_ckpt, mu_ckpt_path)
                 print(f"Saved new high-scoring noiseless candidate: {mu_ckpt_name} (proxy={proxy:.2f})", flush=True)
+        del ckpt, mu_sd
 
     env.close()
     os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)

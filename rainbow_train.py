@@ -153,6 +153,7 @@ def main():
             param_group['lr'] = args.learning_rate
         steps = int(checkpoint['total_steps'])
         gradients = int(checkpoint['gradient_steps'])
+        del checkpoint
         print(f'Resumed {args.resume} at {steps} environment steps (lr={args.learning_rate})')
     online.train()
     target.train()

@@ -7,45 +7,36 @@
       "cmd": [
         "bash",
         "-c",
-        "pgrep -f 'python3 auto_runner.py' | grep -v \"^$PPID$\" | xargs -r kill || true; ps -ef | grep '[p]ython'"
+        "pgrep -f 'python3 auto_runner.py' | grep -v \"^$PPID$\" | xargs -r kill || true"
       ]
     },
     {
-      "id": "job_02_finetune_3500k_lr15e6",
+      "id": "job_06_screen_top_mu",
+      "type": "shell",
+      "timeout": 600,
+      "cmd": [
+        "bash",
+        "-c",
+        "CUDA_VISIBLE_DEVICES=0 python3 screen_candidates.py"
+      ]
+    },
+    {
+      "id": "job_07_finetune_3500k_safe",
       "type": "train_bg",
       "gpu": 0,
-      "log_file": "logs/t2k_ft_lr15e6.log",
+      "log_file": "logs/t2k_ft_safe.log",
       "cmd": [
         "python3",
         "rainbow_train.py",
         "--workers", "2",
-        "--max_steps", "5000000",
+        "--max_steps", "4500000",
         "--n_step", "1",
         "--target_update_frequency", "2000",
         "--learning_rate", "1.5e-5",
-        "--replay_capacity", "200000",
+        "--replay_capacity", "100000",
         "--checkpoint_interval", "100000",
         "--resume", "rainbow_target2k_5m_3500k.pth",
-        "--output", "rainbow_t2k_ft_5m.pth"
-      ]
-    },
-    {
-      "id": "job_03_finetune_3500k_t1k",
-      "type": "train_bg",
-      "gpu": 1,
-      "log_file": "logs/t1k_ft_lr25e6.log",
-      "cmd": [
-        "python3",
-        "rainbow_train.py",
-        "--workers", "2",
-        "--max_steps", "5000000",
-        "--n_step", "1",
-        "--target_update_frequency", "1000",
-        "--learning_rate", "2.5e-5",
-        "--replay_capacity", "200000",
-        "--checkpoint_interval", "100000",
-        "--resume", "rainbow_target2k_5m_3500k.pth",
-        "--output", "rainbow_t1k_ft_5m.pth"
+        "--output", "rainbow_t2k_ft_4500k.pth"
       ]
     }
   ]
