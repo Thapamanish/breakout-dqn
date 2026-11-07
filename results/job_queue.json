@@ -48,6 +48,16 @@
         "-c",
         "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa.py"
       ]
+    },
+    {
+      "id": "job_09_search_noisy_swa_v2",
+      "type": "shell",
+      "timeout": 900,
+      "cmd": [
+        "bash",
+        "-c",
+        "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa_v2.py"
+      ]
     }
   ]
 }
