@@ -1,7 +1,7 @@
-Snapshot time: 2026-11-08T00:01:39Z
+Snapshot time: 2026-11-08T00:05:21Z
 
 === nvidia-smi ===
-Sun Nov  8 00:01:39 2026       
+Sun Nov  8 00:05:21 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
 +-----------------------------------------+------------------------+----------------------+
@@ -10,7 +10,7 @@ Sun Nov  8 00:01:39 2026
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA A100 80GB PCIe          On  |   00000000:17:00.0 Off |                   On |
-| N/A   62C    P0            121W /  300W |                  N/A   |     N/A      Default |
+| N/A   62C    P0            119W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA A100 80GB PCIe          On  |   00000000:65:00.0 Off |                   On |
@@ -18,7 +18,7 @@ Sun Nov  8 00:01:39 2026
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 |   2  NVIDIA A100 80GB PCIe          On  |   00000000:E3:00.0 Off |                   On |
-| N/A   55C    P0            107W /  300W |                  N/A   |     N/A      Default |
+| N/A   56C    P0            109W /  300W |                  N/A   |     N/A      Default |
 |                                         |                        |              Enabled |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -51,11 +51,11 @@ Sun Nov  8 00:01:39 2026
 +-----------------------------------------------------------------------------------------+
 
 === Running Python Processes ===
-jovyan        82      50  0 Nov07 ?        00:00:15 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
-jovyan      2618     158  0 Nov07 pts/0    00:00:02 python3 auto_runner.py
-jovyan      4347    2618 89 Nov07 pts/0    00:14:05 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
-jovyan      4434    4347 10 Nov07 pts/0    00:01:40 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
-jovyan      4435    4347 10 Nov07 pts/0    00:01:41 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
+jovyan        82      50  0 Nov07 ?        00:00:16 /opt/conda/bin/python3.13 /opt/conda/bin/jupyterhub-singleuser
+jovyan      2618     158  0 Nov07 pts/0    00:00:03 python3 auto_runner.py
+jovyan      4347    2618 90 Nov07 pts/0    00:17:27 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
+jovyan      4434    4347 10 Nov07 pts/0    00:02:00 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
+jovyan      4435    4347 10 Nov07 pts/0    00:02:00 python3 rainbow_train.py --workers 2 --max_steps 3800000 --n_step 1 --target_update_frequency 1000 --learning_rate 5e-6 --
 
 === Checkpoints (*.pth) ===
 -rw-r--r-- 1 jovyan users  51M Nov  5 03:13 dqn_3step_5m.pth
@@ -89,7 +89,8 @@ jovyan      4435    4347 10 Nov07 pts/0    00:01:41 python3 rainbow_train.py --w
 -rw-r--r-- 1 jovyan users 129M Nov  7 23:56 rainbow_gentle_3800k_3680k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  7 23:59 rainbow_gentle_3800k_3705k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  8 00:01 rainbow_gentle_3800k_3730k.pth
--rw-r--r-- 1 jovyan users 129M Nov  8 00:01 rainbow_gentle_3800k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  8 00:03 rainbow_gentle_3800k_3755k.pth
+-rw-r--r-- 1 jovyan users 129M Nov  8 00:03 rainbow_gentle_3800k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 00:25 rainbow_n3_1500k_1000k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 00:43 rainbow_n3_1500k_1250k.pth
 -rw-r--r-- 1 jovyan users 129M Nov  6 01:01 rainbow_n3_1500k_1500k.pth
