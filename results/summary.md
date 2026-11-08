@@ -1,8 +1,8 @@
 # Automated Experiment & Evaluation Summary
 
-Last updated: `2026-11-08T00:05:21Z`  
+Last updated: `2026-11-08T00:08:03Z`  
 Runner status: `running`  
-Current task: `eval_proxy on rainbow_gentle_3800k_3630k.pth (GPU None)`
+Current task: `eval_proxy on rainbow_gentle_3800k_3680k.pth (GPU None)`
 
 ## Official 100-Episode Evaluations
 
@@ -51,6 +51,8 @@ Current task: `eval_proxy on rainbow_gentle_3800k_3630k.pth (GPU None)`
 | `rainbow_gentle_3800k_3580k.pth` | **254.76** | `[431.0, 59.0, 59.0, 59.0, 431.0, 283.0, 431.0, 59.0, 359.0]` | 2026-11-08T00:01:34Z |
 | `rainbow_gentle_3800k_3605k.pth` | **304.28** | `[134.0, 332.0, 332.0, 332.0, 134.0, 352.0, 134.0, 332.0, 346.0]` | 2026-11-08T00:04:30Z |
 | `rainbow_gentle_3800k_3630k.pth` | **372.94** | `[369.0, 400.0, 400.0, 400.0, 369.0, 329.0, 369.0, 400.0, 374.0]` | 2026-11-08T00:05:21Z |
+| `rainbow_gentle_3800k_3655k.pth` | **394.18** | `[391.0, 402.0, 402.0, 402.0, 391.0, 349.0, 391.0, 402.0, 419.0]` | 2026-11-08T00:06:24Z |
+| `rainbow_gentle_3800k_3680k.pth` | **305.58** | `[311.0, 144.0, 144.0, 144.0, 311.0, 404.0, 311.0, 144.0, 428.0]` | 2026-11-08T00:08:03Z |
 | `rainbow_n3_1500k.pth` | **71.96** | `[25.0, 109.0, 109.0, 109.0, 25.0, 47.0, 25.0, 109.0, 75.0]` | 2026-11-07T06:47:08Z |
 | `rainbow_n3_1500k_250k.pth` | **2.14** | `-` | - |
 | `rainbow_n3_1500k_500k.pth` | **23.56** | `-` | - |

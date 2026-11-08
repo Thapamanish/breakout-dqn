@@ -13,7 +13,7 @@
     "job_12_official_best_search_v3",
     "job_13_gentle_finetune_3500k"
   ],
-  "current_task": "eval_proxy on rainbow_gentle_3800k_3630k.pth (GPU None)",
+  "current_task": "eval_proxy on rainbow_gentle_3800k_3680k.pth (GPU None)",
   "last_heartbeat": "2026-11-08T00:01:39Z",
   "spawned_pids": {
     "job_02_finetune_3500k_lr15e6": {
