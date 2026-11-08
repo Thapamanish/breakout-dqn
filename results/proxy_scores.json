@@ -241,6 +241,38 @@
   "rainbow_c51_noisy_5m_750k.pth": {
     "proxy": 0.6
   },
+  "rainbow_gentle_3800k.pth": {
+    "elapsed_sec": 386.21,
+    "evaluated_at": "2026-11-07T23:54:59Z",
+    "proxy": 254.76,
+    "scores": [
+      431.0,
+      59.0,
+      59.0,
+      59.0,
+      431.0,
+      283.0,
+      431.0,
+      59.0,
+      359.0
+    ]
+  },
+  "rainbow_gentle_3800k_3580k.pth": {
+    "elapsed_sec": 389.18,
+    "evaluated_at": "2026-11-08T00:01:34Z",
+    "proxy": 254.76,
+    "scores": [
+      431.0,
+      59.0,
+      59.0,
+      59.0,
+      431.0,
+      283.0,
+      431.0,
+      59.0,
+      359.0
+    ]
+  },
   "rainbow_n3_1500k.pth": {
     "elapsed_sec": 22.62,
     "evaluated_at": "2026-11-07T06:47:08Z",
