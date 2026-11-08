@@ -109,6 +109,16 @@
         "--resume", "rainbow_target2k_5m_3500k.pth",
         "--output", "rainbow_gentle_3800k.pth"
       ]
+    },
+    {
+      "id": "job_14_search_noisy_swa_v4",
+      "type": "shell",
+      "timeout": 1600,
+      "cmd": [
+        "bash",
+        "-c",
+        "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa_v4.py"
+      ]
     }
   ]
 }
