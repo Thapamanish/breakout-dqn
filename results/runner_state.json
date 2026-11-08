@@ -15,7 +15,7 @@
     "job_14_search_noisy_swa_v4"
   ],
   "current_task": "idle",
-  "last_heartbeat": "2026-11-08T00:17:14Z",
+  "last_heartbeat": "2026-11-08T00:45:41Z",
   "spawned_pids": {
     "job_02_finetune_3500k_lr15e6": {
       "cmd": [
