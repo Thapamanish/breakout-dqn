@@ -13,7 +13,8 @@
     "job_12_official_best_search_v3",
     "job_13_gentle_finetune_3500k",
     "job_14_search_noisy_swa_v4",
-    "job_15_official_best_search_v4"
+    "job_15_official_best_search_v4",
+    "job_16_search_noisy_swa_v5"
   ],
   "current_task": "idle",
   "last_heartbeat": "2026-11-08T01:40:29Z",
