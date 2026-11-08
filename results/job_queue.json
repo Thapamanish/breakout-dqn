@@ -135,6 +135,16 @@
         "-c",
         "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa_v5.py"
       ]
+    },
+    {
+      "id": "job_17_search_evolutionary_v6",
+      "type": "shell",
+      "timeout": 1600,
+      "cmd": [
+        "bash",
+        "-c",
+        "CUDA_VISIBLE_DEVICES=0 python3 search_evolutionary_v6.py"
+      ]
     }
   ]
 }
