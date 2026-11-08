@@ -1,8 +1,8 @@
 # Automated Experiment & Evaluation Summary
 
-Last updated: `2026-11-08T00:45:42Z`  
+Last updated: `2026-11-08T00:51:07Z`  
 Runner status: `running`  
-Current task: `idle`
+Current task: `official 100-ep eval on rainbow_best_search_v4.pth (GPU None)`
 
 ## Official 100-Episode Evaluations
 
