@@ -1,0 +1,663 @@
+{
+  "best": {
+    "name": "swa_full_gentle_3655k_a0.03",
+    "proxy": 511.16,
+    "scores": [
+      369.0,
+      753.0,
+      753.0,
+      753.0,
+      369.0,
+      392.0,
+      369.0,
+      753.0,
+      394.0
+    ]
+  },
+  "tested": [
+    {
+      "name": "swa_full_gentle_3680k_a0.01",
+      "proxy": 454.62,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_gentle_3680k_a0.02",
+      "ep1": 369.0,
+      "ep2": 385.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3680k_a0.03",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3680k_a0.05",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3680k_a0.08",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3680k_a0.12",
+      "ep1": 420.0,
+      "ep2": 423.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3680k_a0.18",
+      "ep1": 374.0,
+      "ep2": 413.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3680k_a0.25",
+      "ep1": 384.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.01",
+      "proxy": 454.62,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.02",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.03",
+      "ep1": 395.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.05",
+      "ep1": 395.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.08",
+      "ep1": 358.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.12",
+      "ep1": 412.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.18",
+      "ep1": 270.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3780k_a0.25",
+      "ep1": 354.0,
+      "ep2": 299.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.01",
+      "proxy": 455.74,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.02",
+      "proxy": 455.74,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.03",
+      "proxy": 593.4,
+      "scores": [
+        369.0,
+        643.0,
+        608.0,
+        732.0,
+        669.0,
+        170.0,
+        441.0,
+        524.0,
+        787.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.03_exact",
+      "proxy": 511.16,
+      "scores": [
+        369.0,
+        753.0,
+        753.0,
+        753.0,
+        369.0,
+        392.0,
+        369.0,
+        753.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.05",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.08",
+      "ep1": 415.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.12",
+      "ep1": 415.0,
+      "ep2": 423.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.18",
+      "ep1": 419.0,
+      "ep2": 420.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3655k_a0.25",
+      "ep1": 401.0,
+      "ep2": 420.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.01",
+      "proxy": 462.58,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.02",
+      "ep1": 407.0,
+      "ep2": 410.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.03",
+      "ep1": 407.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.05",
+      "ep1": 407.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.08",
+      "ep1": 358.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.12",
+      "ep1": 358.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.18",
+      "ep1": 358.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_gentle_3580k_a0.25",
+      "ep1": 358.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.01",
+      "proxy": 449.98,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        329.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.02",
+      "ep1": 424.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.03",
+      "ep1": 424.0,
+      "ep2": 380.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.05",
+      "ep1": 424.0,
+      "ep2": 380.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.08",
+      "ep1": 394.0,
+      "ep2": 359.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.12",
+      "ep1": 385.0,
+      "ep2": 381.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.18",
+      "ep1": 385.0,
+      "ep2": 415.0,
+      "full": false
+    },
+    {
+      "name": "swa_full_ft4500_4300k_a0.25",
+      "ep1": 385.0,
+      "ep2": 382.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3680k_a0.02",
+      "proxy": 454.62,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3680k_a0.04",
+      "proxy": 454.62,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3680k_a0.08",
+      "ep1": 369.0,
+      "ep2": 419.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3680k_a0.15",
+      "ep1": 369.0,
+      "ep2": 372.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3680k_a0.25",
+      "ep1": 369.0,
+      "ep2": 372.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3680k_a0.40",
+      "ep1": 414.0,
+      "ep2": 297.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3780k_a0.02",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3780k_a0.04",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3780k_a0.08",
+      "ep1": 415.0,
+      "ep2": 380.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3780k_a0.15",
+      "ep1": 415.0,
+      "ep2": 358.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3780k_a0.25",
+      "ep1": 32.0,
+      "ep2": 339.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3780k_a0.40",
+      "ep1": 337.0,
+      "ep2": 270.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3655k_a0.02",
+      "proxy": 454.62,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3655k_a0.04",
+      "proxy": 454.62,
+      "scores": [
+        369.0,
+        590.0,
+        590.0,
+        590.0,
+        369.0,
+        392.0,
+        369.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3655k_a0.08",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3655k_a0.15",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3655k_a0.25",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3655k_a0.40",
+      "ep1": 397.0,
+      "ep2": 269.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_gentle_3580k_a0.02",
+      "proxy": 462.58,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3580k_a0.04",
+      "proxy": 462.58,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3580k_a0.08",
+      "proxy": 462.58,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3580k_a0.15",
+      "proxy": 462.58,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3580k_a0.25",
+      "proxy": 462.58,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_gentle_3580k_a0.40",
+      "proxy": 462.58,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        394.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_conv_ft4500_4300k_a0.02",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_ft4500_4300k_a0.04",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_ft4500_4300k_a0.08",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_ft4500_4300k_a0.15",
+      "ep1": 391.0,
+      "ep2": 338.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_ft4500_4300k_a0.25",
+      "ep1": 421.0,
+      "ep2": 367.0,
+      "full": false
+    },
+    {
+      "name": "swa_conv_ft4500_4300k_a0.40",
+      "ep1": 260.0,
+      "ep2": 414.0,
+      "full": false
+    },
+    {
+      "name": "swa_head_gentle_3680k_a0.01",
+      "proxy": 461.46,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        392.0,
+        407.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_head_gentle_3680k_a0.02",
+      "proxy": 464.06,
+      "scores": [
+        407.0,
+        590.0,
+        590.0,
+        590.0,
+        407.0,
+        405.0,
+        407.0,
+        590.0,
+        390.0
+      ],
+      "full": true
+    },
+    {
+      "name": "swa_head_gentle_3680k_a0.04",
+      "ep1": 411.0,
+      "ep2": 0.0,
+      "full": false
+    }
+  ]
+}
