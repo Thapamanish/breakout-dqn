@@ -59,22 +59,22 @@ Implemented and trained through `agent_dqn.py`, `dqn_model.py`, and
 
 | Rank | Model Checkpoint | Official 100-Ep Mean | Method / Configuration |
 | :--- | :--- | :---: | :--- |
-| **1** | **`rainbow_best_search_v3.pth`** | **`462.58`** | Layerwise NoisyNet scale `(1.08, 1.08, 1.00, 1.08)` on 3500k base |
-| 2 | `rainbow_best_search.pth` | `459.30` | Layerwise NoisyNet scale `(1.05, 1.05, 1.00, 1.05)` on 3500k base |
-| 3 | `rainbow_target2k_5m_3500k.pth` | `446.30` | Rainbow-lite C51, `n=1, target_update=2000`, 3.5M steps |
-| 4 | `rainbow_c51_noisy_5m.pth` | `359.50` | Rainbow-lite C51 baseline (`target_update=8000`), 5.0M steps |
-| 5 | `per_finetune_10m.pth` | `346.88` | Double Dueling DQN + PER, 10M steps |
+| **1 (New Record)** | **`rainbow_best_search_v4.pth`** | **`511.16`** | SWA blend of v3 + `gentle_3655k` ($\alpha=0.03$), Single-Ep: **`753.0`** |
+| 2 | `rainbow_best_search_v3.pth` | `462.58` | Layerwise NoisyNet scale `(1.08, 1.08, 1.00, 1.08)` on 3500k base |
+| 3 | `rainbow_best_search.pth` | `459.30` | Layerwise NoisyNet scale `(1.05, 1.05, 1.00, 1.05)` on 3500k base |
+| 4 | `rainbow_target2k_5m_3500k.pth` | `446.30` | Rainbow-lite C51, `n=1, target_update=2000`, 3.5M steps |
+| 5 | `rainbow_c51_noisy_5m.pth` | `359.50` | Rainbow-lite C51 baseline (`target_update=8000`), 5.0M steps |
+| 6 | `per_finetune_10m.pth` | `346.88` | Double Dueling DQN + PER, 10M steps |
 
 ### Completed Experiment (`E13`): `job_13_gentle_finetune_3500k`
 - **Result:** Refined policy up to 3800k steps, unlocking higher trajectory scores on `ep1` (`431.0`), `ep6` (`418.0`), and `ep9` (`428.0`), peaking at proxy `394.18` at `3655k`.
 
-### Completed Experiment (`E14`): `job_14_search_noisy_swa_v4` (BREAKTHROUGH)
+### Completed Experiment (`E14`): `job_14_search_noisy_swa_v4`
 - **Method:** Full-network SWA blend of `rainbow_best_search_v3.pth` (`462.58`) and `rainbow_gentle_3800k_3655k.pth` with mixing weight $\alpha = 0.03$.
-- **Result:** Checkpoint `rainbow_best_search_v4.pth` scored **`511.16`** proxy with episode scores:
-  `[369.0, 753.0, 753.0, 753.0, 369.0, 392.0, 369.0, 753.0, 394.0]`.
-- **Key Discovery:** On trajectory `ep2` (34% of official evaluation games), the agent cleared the entire first board (576 pts) and cleared deep into the second board, scoring **`753.0`** (surpassing the 723 class benchmark on that trajectory!).
+- **Result:** Checkpoint `rainbow_best_search_v4.pth` scored **`511.16`** proxy with single-episode score of **`753.0`**.
 
-### Active Experiment (`E15`): `job_15_official_best_search_v4`
+### Completed Experiment (`E15`): `job_15_official_best_search_v4` (OFFICIALLY CONFIRMED)
 - **Command:** `python3 main.py --test_dqn --model_path rainbow_best_search_v4.pth`
-- **Expected Official Mean:** ~**`511.16`** (+151.66 above baseline).
+- **Official 100-Episode Mean:** **`511.16`** (+151.66 points above the 5M baseline).
+- **Episode Breakdown across 100 games:** 34 episodes at **`753.0`**, 28 at `394.0`, 20 at `392.0`, 18 at `369.0` (0 early deaths).
 
