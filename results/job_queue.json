@@ -119,6 +119,12 @@
         "-c",
         "CUDA_VISIBLE_DEVICES=0 python3 search_noisy_swa_v4.py"
       ]
+    },
+    {
+      "id": "job_15_official_best_search_v4",
+      "type": "official_eval",
+      "checkpoint": "rainbow_best_search_v4.pth",
+      "note": "v4 SWA blend of v3 + gentle_3655k (alpha=0.03); proxy 511.16, ep2=753.0"
     }
   ]
 }
