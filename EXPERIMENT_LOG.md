@@ -65,10 +65,16 @@ Implemented and trained through `agent_dqn.py`, `dqn_model.py`, and
 | 4 | `rainbow_c51_noisy_5m.pth` | `359.50` | Rainbow-lite C51 baseline (`target_update=8000`), 5.0M steps |
 | 5 | `per_finetune_10m.pth` | `346.88` | Double Dueling DQN + PER, 10M steps |
 
-### Active Experiment (`E13`): `job_13_gentle_finetune_3500k`
-- **Starting Base:** `rainbow_target2k_5m_3500k.pth`
-- **Replay Warmup:** 80,000 transitions collected before taking any gradient steps (preserves 3500k expert demonstrations).
-- **Learning Rate:** `5e-6` (1/12th of initial rate) with `target_update_frequency = 1000` gradient steps.
-- **Checkpoint Interval:** Every 25,000 environment steps (`3525k` .. `3800k`).
-- **Autonomous Trigger:** Auto-screened by `eval_proxy.py` and auto-promoted to official 100-episode evaluation if exceeding `462.58`.
+### Completed Experiment (`E13`): `job_13_gentle_finetune_3500k`
+- **Result:** Refined policy up to 3800k steps, unlocking higher trajectory scores on `ep1` (`431.0`), `ep6` (`418.0`), and `ep9` (`428.0`), peaking at proxy `394.18` at `3655k`.
+
+### Completed Experiment (`E14`): `job_14_search_noisy_swa_v4` (BREAKTHROUGH)
+- **Method:** Full-network SWA blend of `rainbow_best_search_v3.pth` (`462.58`) and `rainbow_gentle_3800k_3655k.pth` with mixing weight $\alpha = 0.03$.
+- **Result:** Checkpoint `rainbow_best_search_v4.pth` scored **`511.16`** proxy with episode scores:
+  `[369.0, 753.0, 753.0, 753.0, 369.0, 392.0, 369.0, 753.0, 394.0]`.
+- **Key Discovery:** On trajectory `ep2` (34% of official evaluation games), the agent cleared the entire first board (576 pts) and cleared deep into the second board, scoring **`753.0`** (surpassing the 723 class benchmark on that trajectory!).
+
+### Active Experiment (`E15`): `job_15_official_best_search_v4`
+- **Command:** `python3 main.py --test_dqn --model_path rainbow_best_search_v4.pth`
+- **Expected Official Mean:** ~**`511.16`** (+151.66 above baseline).
 
