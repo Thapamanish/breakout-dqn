@@ -7,6 +7,9 @@ so they load natively via:
 without modifying any protected files.
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import copy
 import json
 import math

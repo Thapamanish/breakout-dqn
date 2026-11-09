@@ -20,6 +20,9 @@ Protected course files (test.py, environment.py, atari_wrapper.py, main.py,
 agent.py, agent_dqn.py) and *.pth checkpoints are NEVER modified.
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import glob
 import json
 import os

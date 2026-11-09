@@ -1,4 +1,7 @@
 """Record one five-life Breakout game using the trained agent."""
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import argparse
 import os
 

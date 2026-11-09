@@ -10,6 +10,9 @@ Explores:
 Target: Unlock board-clearing (750+) on a second trajectory (ep9 or ep6) to push toward 600-723.
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import copy
 import json
 import os

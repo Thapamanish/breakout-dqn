@@ -6,6 +6,9 @@ which scored 459.30 proxy on rainbow_target2k_5m_3500k.pth.
 Never overwrites existing checkpoints: new bests go to rainbow_best_search_v3.pth.
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import copy
 import json
 import os

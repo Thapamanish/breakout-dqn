@@ -6,6 +6,9 @@ at startup that base_3500k reproduces [395.0, 590.0] on (ep1, ep2), and logs
 all candidate (ep1, ep2) and full 9-episode proxy scores.
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import copy
 import itertools
 import json

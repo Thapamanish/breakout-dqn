@@ -13,6 +13,9 @@ Strategy:
    - Side-bias directional nudge (+0.01 to action 2=RIGHT or 3=LEFT to promote corner tunneling)
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import copy
 import json
 import math

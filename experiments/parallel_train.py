@@ -5,6 +5,9 @@ This leaves the original Agent_DQN and its checkpoint format unchanged. It
 uses multiple subprocess environments to keep the learner supplied with
 transitions and DataParallel when multiple CUDA devices are visible.
 """
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import argparse
 import os
 import random

@@ -5,6 +5,9 @@ the first nine outer iterations in ``test.test``.  It is not a replacement for
 the 100-episode course evaluation.
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import time
 
 from main import parse as parse_official_args

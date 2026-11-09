@@ -10,6 +10,9 @@ Goal: Retain the 590.0 board-clear on ep2 while pulling in the 418-431 gains on 
 to push official 100-episode mean past 480-500+.
 """
 
+import os, sys
+for _p in (os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))): 
+    if _p not in sys.path: sys.path.insert(0, _p)
 import copy
 import json
 import os
