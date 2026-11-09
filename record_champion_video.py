@@ -70,6 +70,12 @@ def main():
     print(f"Videos saved to: ./{video_dir}/", flush=True)
     print(f"=======================================================", flush=True)
 
+    # Automatically stitch clips into a single continuous video
+    from combine_videos import combine_videos
+    combined_out = "breakout_champion_753_full.mp4"
+    combine_videos(input_dir=video_dir, output_path=combined_out)
+
 
 if __name__ == "__main__":
     main()
+
