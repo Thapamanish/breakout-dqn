@@ -14,7 +14,8 @@
     "job_13_gentle_finetune_3500k",
     "job_14_search_noisy_swa_v4",
     "job_15_official_best_search_v4",
-    "job_16_search_noisy_swa_v5"
+    "job_16_search_noisy_swa_v5",
+    "job_17_search_evolutionary_v6"
   ],
   "current_task": "idle",
   "last_heartbeat": "2026-11-09T16:25:04Z",
