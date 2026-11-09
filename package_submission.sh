@@ -41,11 +41,11 @@ cp generate_report.py plot_real_learning_curve.py create_notebook_report.py "$PK
 
 # Optional supporting files
 cp EXPERIMENT_LOG.md report_hw3.ipynb manish_thapa_hw3.tex "$PKG_DIR/"
-cp experiment_comparison.png learning_curve.png "$PKG_DIR/"
+cp experiment_comparison.png learning_curve.png checkpoint_eval_vs_steps.png learning_curve_30ep.png "$PKG_DIR/"
 [ -f "results/screenshot_terminal.png" ] && cp results/screenshot_terminal.png "$PKG_DIR/"
 [ -f "results/screenshot_terminal.png" ] && cp results/screenshot_terminal.png "$PKG_DIR/results/"
 cp results/official_scores.json results/proxy_scores.json results/summary.md "$PKG_DIR/results/"
-cp results/experiment_comparison.png results/learning_curve.png "$PKG_DIR/results/"
+cp results/experiment_comparison.png results/learning_curve.png results/checkpoint_eval_vs_steps.png results/learning_curve_30ep.png "$PKG_DIR/results/"
 
 # Experiments & tests (excluding __pycache__)
 cp experiments/*.py "$PKG_DIR/experiments/"
