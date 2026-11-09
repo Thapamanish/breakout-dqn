@@ -145,6 +145,16 @@
         "-c",
         "CUDA_VISIBLE_DEVICES=0 python3 search_evolutionary_v6.py"
       ]
+    },
+    {
+      "id": "job_18_build_and_link_default",
+      "type": "shell",
+      "timeout": 300,
+      "cmd": [
+        "bash",
+        "-c",
+        "python3 build_checkpoints.py"
+      ]
     }
   ]
 }

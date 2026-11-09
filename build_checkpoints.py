@@ -75,6 +75,10 @@ def build_v4(base_v3_path="rainbow_best_search_v3.pth",
 
 
 if __name__ == "__main__":
+    import shutil
     build_v3()
     if os.path.exists("rainbow_gentle_3800k_3655k.pth"):
         build_v4()
+    if os.path.exists("rainbow_best_search_v4.pth"):
+        shutil.copyfile("rainbow_best_search_v4.pth", "dqn_model.pth")
+        print("Copied rainbow_best_search_v4.pth -> dqn_model.pth (default test target)")
