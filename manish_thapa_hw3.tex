@@ -423,7 +423,7 @@ Rather than synthesizing an estimated episode-level curve from step counts, Figu
 \begin{figure}[htbp]
     \centering
     \reportimage{learning_curve.png}{0.95}
-    \caption{Checkpoint evaluation reward versus environment steps across training. Evaluates saved checkpoints using the unclipped 5-life test procedure every 250,000 environment steps, comparing target update intervals of 2,000 versus 8,000 gradient updates.}
+    \caption{Evaluation scores of saved checkpoints versus environment steps for two target-network update intervals. This figure shows checkpoint performance, not a rolling 30-episode training average. Circles represent 9-episode proxy tests; stars represent full 100-episode evaluations.}
     \label{fig:learning}
 \end{figure}
 
