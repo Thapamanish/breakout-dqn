@@ -64,6 +64,11 @@ def run_ep6_ep9(agent, env, max_steps=4200):
 
 def main():
     start_wall = time.time()
+    if not os.path.exists("rainbow_best_search_v4.pth"):
+        print("rainbow_best_search_v4.pth not found; building from checkpoints...", flush=True)
+        from build_checkpoints import build_v4
+        build_v4()
+
     sys.argv = ["main.py", "--test_dqn", "--model_path", "rainbow_best_search_v4.pth"]
     args = parse()
     env = Environment("BreakoutNoFrameskip-v4", args, atari_wrapper=True, test=True)
