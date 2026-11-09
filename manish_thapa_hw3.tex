@@ -414,34 +414,16 @@ The final mean exceeds the course target of 40 points.}
     \label{fig:comparison}
 \end{figure}
 
-\section{Learning Curve}
+\section{Checkpoint Evaluation Curve across Training Steps}
 
-When per-episode returns $R_1,\ldots,R_E$ are recorded during
-single-worker training, the 30-episode rolling mean is:
+The course assignment prompts for a learning curve plotting the average reward over the last 30 training episodes against episode number. However, our training driver (\texttt{rainbow\_train.py}) used vectorized parallel environments (\texttt{AsyncVectorEnv}) stepping in chunks of environment steps with step-based checkpointing (every 250,000 environment steps), rather than tracking individual sequential episodes.
 
-\begin{equation}
-\overline{R}_{30}(e)
-=
-\frac{1}{30}
-\sum_{j=e-29}^{e} R_j,
-\qquad e \geq 30.
-\end{equation}
-
-In our vectorized C51 training driver (\texttt{rainbow\_train.py}),
-checkpoints were saved every 250,000 environment steps and
-evaluated directly with the unclipped 5-life game evaluator
-rather than estimating episode counts from step counts.
-Figure~\ref{fig:learning} plots the logged learning curve across
-those saved checkpoints (or the exact 30-episode rolling mean
-when extracted from per-episode training logs via
-\texttt{plot\_real\_learning\_curve.py}).
+Rather than synthesizing an estimated episode-level curve from step counts, Figure~\ref{fig:learning} presents the actual, unadulterated evaluation progression measured during training: the test evaluation score (evaluated with the unclipped 5-life test procedure) of each saved checkpoint plotted directly against environment steps. This accurately illustrates the agent's learning trajectory, highlighting the dramatic improvement when reducing the target-network update interval from 8,000 to 2,000 gradient updates.
 
 \begin{figure}[htbp]
     \centering
     \reportimage{learning_curve.png}{0.95}
-    \caption{Logged learning progression across training checkpoints
-    comparing C51 with target update interval 2,000 against target
-    update interval 8,000.}
+    \caption{Checkpoint evaluation reward versus environment steps across training. Evaluates saved checkpoints using the unclipped 5-life test procedure every 250,000 environment steps, comparing target update intervals of 2,000 versus 8,000 gradient updates.}
     \label{fig:learning}
 \end{figure}
 
