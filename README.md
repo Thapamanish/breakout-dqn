@@ -27,17 +27,17 @@ The animated capture below shows the final submitted checkpoint [`dqn_model.pth`
 
 ---
 
-## Performance Highlights
+## Performance Highlights & Experiment Details
 
-| Milestone / Architecture | 100-Episode Mean | Peak Single Episode | Status |
-| :--- | :---: | :---: | :---: |
-| **Course Threshold Requirement** | > 40.00 | — | Minimum Target |
-| **Dueling Double-DQN Baseline** | 360.36 | 412.0 | Completed |
-| **Prioritized Experience Replay (PER)** | 346.88 | 390.0 | Completed |
-| **C51 + NoisyNet (Target interval 8K)** | 359.50 | 410.0 | Completed |
-| **C51 + NoisyNet (Target interval 2K)** | 446.30 | 545.0 | Completed |
-| **NoisyNet Hyperparameter Calibration** | 462.58 | 610.0 | Completed |
-| **Final Checkpoint SWA Blend (`dqn_model.pth`)** | **505.96** | **753.0** | **Submitted Deliverable** |
+| Milestone / Architecture | 100-Episode Mean | Peak Single Episode | Experiment Notes |
+| :--- | :---: | :---: | :--- |
+| **Course Threshold Requirement** | > 40.00 | — | Minimum passing benchmark |
+| **Dueling Double-DQN Baseline** | 360.36 | 412.0 | Nature CNN + dueling heads + Double DQN |
+| **Prioritized Experience Replay (PER)** | 346.88 | 390.0 | Proportional prioritized replay buffer |
+| **C51 + NoisyNet (Target interval 8K)** | 359.50 | 410.0 | Categorical distributional RL + NoisyLinear |
+| **C51 + NoisyNet (Target interval 2K)** | 446.30 | 545.0 | Tightened target synchronization interval |
+| **NoisyNet Hyperparameter Calibration** | 462.58 | 610.0 | Calibrated exploration noise parameters |
+| **Final Checkpoint SWA Blend (`dqn_model.pth`)** | **505.96** | **753.0** | **Stochastic Weight Averaging (Submitted)** |
 
 <p align="center">
   <img src="assets/screenshot_terminal.png" alt="Official Evaluation Terminal Output" width="720" />
@@ -114,24 +114,6 @@ Flatten: 3,136 features
 
 ---
 
-## Experimental Progress & Visualizations
-
-### Performance Across Experiment Stages
-Comparison of mean evaluation reward across successive architectural stages:
-
-<p align="center">
-  <img src="assets/experiment_stages_eval.png" alt="Evaluation Performance Across Experiment Stages" width="700" />
-</p>
-
-### Checkpoint Evaluation vs. Environment Steps
-Performance progression comparing 2,000-step versus 8,000-step target update intervals across training:
-
-<p align="center">
-  <img src="assets/checkpoint_eval_vs_steps.png" alt="Checkpoint Evaluation vs Steps" width="700" />
-</p>
-
----
-
 ## Repository Structure
 
 ```text
@@ -139,9 +121,7 @@ breakout-dqn/
 ├── assets/
 │   ├── breakout_champion_753.gif     # Animated preview of 753.0 record episode
 │   ├── breakout_champion_753.mp4     # Continuous MP4 gameplay video
-│   ├── screenshot_terminal.png       # Terminal verification screenshot
-│   ├── experiment_stages_eval.png    # Experiment stages progress chart
-│   └── checkpoint_eval_vs_steps.png  # Evaluation scores vs environment steps
+│   └── screenshot_terminal.png       # Terminal verification screenshot
 ├── dqn_model.pth                     # Trained champion model checkpoint (38.56 MB)
 ├── main.py                           # [Protected] Entry point for training and testing
 ├── test.py                           # [Protected] Official evaluation loop (100 episodes)
