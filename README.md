@@ -124,17 +124,10 @@ Comparison of mean evaluation reward across successive architectural stages:
 </p>
 
 ### Checkpoint Evaluation vs. Environment Steps
-Performance progression comparing 2,000-step versus 8,000-step target update intervals:
+Performance progression comparing 2,000-step versus 8,000-step target update intervals across training:
 
 <p align="center">
   <img src="assets/checkpoint_eval_vs_steps.png" alt="Checkpoint Evaluation vs Steps" width="700" />
-</p>
-
-### 30-Episode Rolling Mean Learning Curve
-Rolling mean training curve over 30 consecutive episodes:
-
-<p align="center">
-  <img src="assets/learning_curve_30ep.png" alt="30-Episode Rolling Mean Learning Curve" width="700" />
 </p>
 
 ---
@@ -147,9 +140,8 @@ breakout-dqn/
 │   ├── breakout_champion_753.gif     # Animated preview of 753.0 record episode
 │   ├── breakout_champion_753.mp4     # Continuous MP4 gameplay video
 │   ├── screenshot_terminal.png       # Terminal verification screenshot
-│   ├── experiment_stages_eval.png    # Experiment stages bar chart
-│   ├── checkpoint_eval_vs_steps.png  # Evaluation scores vs environment steps
-│   └── learning_curve_30ep.png       # 30-episode rolling mean curve
+│   ├── experiment_stages_eval.png    # Experiment stages progress chart
+│   └── checkpoint_eval_vs_steps.png  # Evaluation scores vs environment steps
 ├── dqn_model.pth                     # Trained champion model checkpoint (38.56 MB)
 ├── main.py                           # [Protected] Entry point for training and testing
 ├── test.py                           # [Protected] Official evaluation loop (100 episodes)
