@@ -110,13 +110,33 @@ Flatten: 3,136 features
 
 ---
 
+## Experimental Progress & Visualizations
+
+### Performance Across Experiment Stages
+Comparison of mean evaluation reward across successive architectural stages:
+
+<p align="center">
+  <img src="assets/experiment_stages_eval.png" alt="Evaluation Performance Across Experiment Stages" width="700" />
+</p>
+
+### Checkpoint Evaluation vs. Environment Steps
+Performance progression comparing 2,000-step versus 8,000-step target update intervals across training:
+
+<p align="center">
+  <img src="assets/checkpoint_eval_vs_steps.png" alt="Checkpoint Evaluation vs Steps" width="700" />
+</p>
+
+---
+
 ## Repository Structure
 
 ```text
 breakout-dqn/
 ├── assets/
 │   ├── breakout_champion_753.gif     # Animated preview of 753.0 record episode
-│   └── breakout_champion_753.mp4     # Continuous MP4 gameplay video
+│   ├── breakout_champion_753.mp4     # Continuous MP4 gameplay video
+│   ├── experiment_stages_eval.png    # Experiment stages progress chart
+│   └── checkpoint_eval_vs_steps.png  # Evaluation scores vs environment steps
 ├── dqn_model.pth                     # Trained champion model checkpoint (38.56 MB)
 ├── main.py                           # [Protected] Entry point for training and testing
 ├── test.py                           # [Protected] Official evaluation loop (100 episodes)
