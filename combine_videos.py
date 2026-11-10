@@ -12,7 +12,7 @@ import subprocess
 import sys
 
 
-def combine_videos(input_dir="test_videos", output_path="breakout_champion_753_full.mp4"):
+def combine_videos(input_dir="test_videos", output_path="assets/breakout_champion_753.mp4"):
     # Find all mp4 files in input_dir sorted by name / creation
     video_files = sorted(glob.glob(os.path.join(input_dir, "*.mp4")))
     if not video_files:
@@ -23,6 +23,10 @@ def combine_videos(input_dir="test_videos", output_path="breakout_champion_753_f
     print(f"Found {len(video_files)} video clips in {input_dir}/:")
     for f in video_files:
         print(f"  - {f}")
+
+    parent_dir = os.path.dirname(output_path)
+    if parent_dir:
+        os.makedirs(parent_dir, exist_ok=True)
 
     # Build concat file for ffmpeg
     list_file = os.path.join(input_dir, "concat_list.txt")

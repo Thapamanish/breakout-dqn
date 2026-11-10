@@ -7,16 +7,26 @@
 \usepackage{microtype}
 \usepackage[hidelinks]{hyperref}
 
+\graphicspath{{assets/}{results/}{./}}
+
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 
-% Display a placeholder when an image has not yet been uploaded.
+% Display image from assets/, results/, or current directory; fallback to placeholder.
 \newcommand{\reportimage}[2]{%
-  \IfFileExists{#1}{%
-    \includegraphics[width=#2\linewidth]{#1}%
+  \IfFileExists{assets/#1}{%
+    \includegraphics[width=#2\linewidth]{assets/#1}%
   }{%
-    \fbox{%
-      \parbox[c][3cm][c]{0.88\linewidth}{%
-        \centering Upload \texttt{\detokenize{#1}} here.%
+    \IfFileExists{results/#1}{%
+      \includegraphics[width=#2\linewidth]{results/#1}%
+    }{%
+      \IfFileExists{#1}{%
+        \includegraphics[width=#2\linewidth]{#1}%
+      }{%
+        \fbox{%
+          \parbox[c][3cm][c]{0.88\linewidth}{%
+            \centering Upload \texttt{\detokenize{#1}} here.%
+          }%
+        }%
       }%
     }%
   }%

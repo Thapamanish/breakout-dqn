@@ -70,10 +70,28 @@ def main():
     print(f"Videos saved to: ./{video_dir}/", flush=True)
     print(f"=======================================================", flush=True)
 
-    # Automatically stitch clips into a single continuous video
+    # Automatically stitch clips into a single continuous video and animated GIF
+    os.makedirs("assets", exist_ok=True)
+    combined_mp4 = "assets/breakout_champion_753.mp4"
+    combined_gif = "assets/breakout_champion_753.gif"
+
     from combine_videos import combine_videos
-    combined_out = "breakout_champion_753_full.mp4"
-    combine_videos(input_dir=video_dir, output_path=combined_out)
+    combine_videos(input_dir=video_dir, output_path=combined_mp4)
+
+    # Convert to high-quality animated GIF for inline README preview
+    import subprocess
+    gif_cmd = [
+        "ffmpeg", "-y",
+        "-i", combined_mp4,
+        "-vf", "fps=15,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=128[p];[s1][p]paletteuse=dither=bayer",
+        combined_gif
+    ]
+    try:
+        subprocess.run(gif_cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True)
+        print(f"SUCCESS! Animated GIF created: {combined_gif}")
+        print(f"GIF size: {os.path.getsize(combined_gif) / (1024 * 1024):.2f} MB")
+    except Exception as e:
+        print(f"Warning: Could not create animated GIF: {e}")
 
 
 if __name__ == "__main__":

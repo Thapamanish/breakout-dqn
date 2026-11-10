@@ -7,7 +7,7 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Large intermediate checkpoints
+# Intermediate checkpoints & temporary video folders
 *.pth
 *.pt
 checkpoints_archive/
@@ -17,7 +17,29 @@ final_video/
 *.log
 nohup.out
 
+# Runner telemetry & search dumps
+results/job_outputs/
+results/runner_state.json
+results/job_queue.json
+results/system_snapshot.txt
+results/mu_and_fixed_proxy.json
+results/search_*.json
+
+# Submission archives
+manish_thapa_hw3.zip
+manish_thapa_hw3/
+
+# LaTeX build artifacts
+*.aux
+*.out
+*.synctex.gz
+
+# Root generated plots (tracked in assets/ and results/)
+/*.png
+
 # Track champion deliverable model
 !dqn_model.pth
+
+
 
 
