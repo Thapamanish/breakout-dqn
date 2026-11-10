@@ -47,7 +47,7 @@ The animated capture below shows the final submitted checkpoint [`dqn_model.pth`
 
 ## Quickstart & Evaluation
 
-### 1. Environment Setup
+### 1. Download & Install Dependencies
 
 ```bash
 git clone https://github.com/Thapamanish/breakout-dqn.git
@@ -58,7 +58,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Run the Official Evaluation
+### 2. Run the Evaluation
 
 The evaluation tests the agent over 100 episodes (5 lives per episode) seeded with `11037`:
 
@@ -75,20 +75,15 @@ Mean: 505.96
 Highest Episode: 753.0
 ```
 
-### 3. Record Gameplay Video
-
-To record and stitch high-scoring evaluation gameplay into MP4 and GIF:
+To record evaluation gameplay videos locally:
 
 ```bash
-python3 record_champion_video.py
+python3 main.py --test_dqn --model_path dqn_model.pth --record_video
 ```
-This produces:
-- `assets/breakout_champion_753.mp4` (full continuous MP4)
-- `assets/breakout_champion_753.gif` (animated GIF)
 
 ---
 
-## Architectural Enhancements
+## Architectural Details & Innovations
 
 The champion agent combines key components of DeepMind's Rainbow DQN architecture tailored for Atari Breakout:
 
@@ -135,7 +130,7 @@ Performance progression comparing 2,000-step versus 8,000-step target update int
   <img src="assets/checkpoint_eval_vs_steps.png" alt="Checkpoint Evaluation vs Steps" width="700" />
 </p>
 
-### Rubric 30-Episode Rolling Mean Learning Curve
+### 30-Episode Rolling Mean Learning Curve
 Rolling mean training curve over 30 consecutive episodes:
 
 <p align="center">
@@ -155,27 +150,20 @@ breakout-dqn/
 │   ├── experiment_stages_eval.png    # Experiment stages bar chart
 │   ├── checkpoint_eval_vs_steps.png  # Evaluation scores vs environment steps
 │   └── learning_curve_30ep.png       # 30-episode rolling mean curve
-├── dqn_model.pth                     # Final submitted model checkpoint (38.56 MB)
-├── manish_thapa_hw3.pdf              # Full PDF project report
-├── manish_thapa_hw3.tex              # LaTeX source document
+├── dqn_model.pth                     # Trained champion model checkpoint (38.56 MB)
+├── main.py                           # [Protected] Entry point for training and testing
+├── test.py                           # [Protected] Official evaluation loop (100 episodes)
+├── agent.py                          # [Protected] Base agent interface
 ├── agent_dqn.py                      # Student DQN agent implementation
 ├── dqn_model.py                      # Neural network architectures (DQN, RainbowDQN)
 ├── argument.py                       # CLI parsing and default hyperparameters
 ├── rainbow_train.py                  # Distributed multi-worker Rainbow-lite trainer
 ├── rainbow_utils.py                  # Prioritized replay, SumTree, and C51 projection
-├── main.py                           # [Protected] Entry point for training/testing
-├── test.py                           # [Protected] Evaluation harness (100 episodes)
 ├── environment.py                    # [Protected] Gymnasium environment wrapper
 ├── atari_wrapper.py                  # [Protected] DeepMind Atari frame transformations
-├── agent.py                          # [Protected] Base agent class
-├── package_submission.sh             # Submission packager & integrity verification
-├── plot_real_learning_curve.py       # Visualization generator script
-├── record_champion_video.py          # Script to record and stitch champion gameplay
-├── combine_videos.py                 # Video concatenation utility
-├── report_hw3.ipynb                  # Interactive Jupyter notebook report
 ├── requirements.txt                  # Python dependencies
-└── tests/
-    └── test_nstep.py                 # Unit tests for multi-step return buffer
+├── .gitignore                        # Git exclusion rules
+└── README.md                         # Project documentation and experiment details
 ```
 
 > **Note on Protected Files:**  
@@ -193,18 +181,6 @@ python3 rainbow_train.py \
   --max_steps 5000000 \
   --target_update_frequency 2000 \
   --output rainbow_model.pth
-```
-
-To run unit tests:
-
-```bash
-python3 tests/test_nstep.py
-```
-
-To build and verify the course submission archive (`manish_thapa_hw3.zip`):
-
-```bash
-bash package_submission.sh
 ```
 
 ---
