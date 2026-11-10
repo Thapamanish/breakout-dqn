@@ -39,10 +39,6 @@ The animated capture below shows the final submitted checkpoint [`dqn_model.pth`
 | **NoisyNet Hyperparameter Calibration** | 462.58 | 610.0 | Calibrated exploration noise parameters |
 | **Final Checkpoint SWA Blend (`dqn_model.pth`)** | **505.96** | **753.0** | **Stochastic Weight Averaging (Submitted)** |
 
-<p align="center">
-  <img src="assets/screenshot_terminal.png" alt="Official Evaluation Terminal Output" width="720" />
-</p>
-
 ---
 
 ## Quickstart & Evaluation
@@ -120,8 +116,7 @@ Flatten: 3,136 features
 breakout-dqn/
 ├── assets/
 │   ├── breakout_champion_753.gif     # Animated preview of 753.0 record episode
-│   ├── breakout_champion_753.mp4     # Continuous MP4 gameplay video
-│   └── screenshot_terminal.png       # Terminal verification screenshot
+│   └── breakout_champion_753.mp4     # Continuous MP4 gameplay video
 ├── dqn_model.pth                     # Trained champion model checkpoint (38.56 MB)
 ├── main.py                           # [Protected] Entry point for training and testing
 ├── test.py                           # [Protected] Official evaluation loop (100 episodes)
