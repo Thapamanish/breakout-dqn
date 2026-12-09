@@ -1,5 +1,7 @@
 # Atari Breakout — Rainbow-lite Deep Q-Network (DQN)
 
+> **Retired.** This reinforcement-learning coursework is preserved with its final checkpoint, recorded gameplay, and evaluation notes.
+
 A reinforcement learning course project that trains a Rainbow-lite DQN to play Atari Breakout. Watch the [recorded gameplay](assets/breakout_champion_753.mp4) or follow [Quickstart & Evaluation](#quickstart--evaluation) to evaluate the saved checkpoint with the documented 100-episode protocol.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
